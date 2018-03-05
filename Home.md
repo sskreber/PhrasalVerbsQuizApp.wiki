@@ -11,3 +11,5 @@ There are 3 difficulty levels or modes (Easy/Medium/Hard):
 
 In the end, the app displays a message with the calculated score of the user, and even advises them to choose another level where applicable.
 
+![Welcome screen, difficulties](https://github.com/sskreber/PhrasalVerbsQuizApp/blob/master/app/src/main/res/drawable/Screenshot%20-%20Welcome%20screen%2C%20difficulty.png)
+
