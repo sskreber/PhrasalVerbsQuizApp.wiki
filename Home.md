@@ -13,7 +13,7 @@ In the end, the app displays a message with the calculated score of the user, an
 
 **Welcome screen, difficulty levels**
 
-![Welcome screen, difficulty levels (https://github.com/sskreber/PhrasalVerbsQuizApp/blob/master/app/src/main/res/drawable/Screenshot%20-%20Welcome%20screen%2C%20difficulty.png)
+![Welcome screen, difficulty levels](https://github.com/sskreber/PhrasalVerbsQuizApp/blob/master/app/src/main/res/drawable/Screenshot%20-%20Welcome%20screen%2C%20difficulty.png)
 
 **Easy mode**
 
